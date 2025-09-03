@@ -8,3 +8,14 @@ wheels/
 
 # Virtual environments
 .venv
+
+# files
+.env
+Chiikawa-doll-rebbit-smallba--2/
+FastSAM/
+models/
+My-Project-1/
+myresult/
+runs/
+images/
+
